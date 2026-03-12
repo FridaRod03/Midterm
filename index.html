@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Load bootrsap and jquery-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/styles.css" />    
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha256-pasqAKBDmFT4eHoN2ndd8njp8ZXl1zAlnc8p6T3NsX2k=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVCLldVIn0L3/kskQ10NcJpC5fY9s9c1Z27D8P8" crossorigin="anonymous"></script>
+  <script src="./js/script.js"></script>
+  <title>Random User Generator</title>
+</head>
+<body>
+  <div>
+      <!-- Navigation -->
+      <!--Use bootstrap to add navigation bar-->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Random User Generator</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">GitHub</a>
+            </li>
+            <li class="nav-item">
+              <input type="text" class="form-control" placeholder="Search...">
+            </li>
+            <li class="nav-item">
+              <button class="btn btn-outline-primary ml-2">Login</button>
+            </li>
+            <li class="nav-item">
+              <button class="btn btn-primary ml-2">Sign Up</button>
+            </li>
+          </ul>
+        </div>
+  
+      
+      
+      <!-- TODO -->
+
+
+      <!-- Header -->
+      <div>
+        <h1>CSCI 3342 Midterm Exam</h1>
+        <h2>Random User Generator</h2>
+      </div>
+      
+      
+      <!-- Main Content: Profile Card -->    
+      <div class="profile-container">
+        <div class="profile">
+          <div class="image">
+            <img src="./images/user.jpg" alt="profile pic"/>
+          </div>
+          <div class="details">
+            <p>Name: <span id="name">Full name</span></p>
+            <p>Email:
+              <span id="email">email@gmail.com</span>
+            </p>
+            <p>Location: <span id="address">Edinburg, TX</span></p>
+            <p>Age: <span id="age">30</span></p>
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Next Button -->
+      <div class="next">
+        <button id="next-btn" class="relative bg-black text-white px-4 py-2 rounded w-full my-4">
+          Next Profile
+        </button>
+      </div>
+      
+  </div>  
+</body>
+</html>
